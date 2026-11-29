@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version :** 2.2.3 · **Dernière mise à jour :** 2026-11-22
+**Version :** 2.3.0 · **Dernière mise à jour :** 2026-11-29
 
 **État :** stable · **Hors ligne :** complet
 
@@ -28,6 +28,7 @@ Akasha est un registre personnel d'enregistrements (pensées, événements, conn
 - « Voir son propre code » : affiche la source complète que l'application écrit lors de la réincarnation (copie ou téléchargement).
 - « Vérifier l'intégrité » : vérifie la propriété de point fixe (réexportation à l'octet près), la présence unique du bloc de données et le rechargement de tous les enregistrements.
 - « Exporter en JSON », « Exporter en Markdown » (un seul fichier `akasha-records.md`, avec les titres par ordre alphabétique) et « Importer (JSON / .html) ».
+- **Import Markdown, modèles, note du jour (2.3.0) :** « Importer Markdown » lit un fichier `akasha-records.md` (écrit par « Exporter Markdown » : titre, catégorie, résonance, étiquettes, date et corps sont restitués ; les enregistrements identiques déjà présents sont ignorés) ou tout autre fichier `.md`/`.txt` comme une seule inscription (le premier `# Titre` devient le titre). Limites : les titres Markdown du corps sont décalés de 3 niveaux à l'export puis ramenés à l'import, donc les titres de niveau 4 ou plus profonds reviennent au niveau 3. Une nouvelle inscription peut partir d'un **modèle** (Journal, Note de lecture, Projet), et l'entrée de menu **Note du jour** ouvre (ou crée, avec la date du jour pour titre et l'étiquette `notita-zilei`) la note quotidienne.
 - Liens entre enregistrements : `[[Titre]]` dans le contenu devient un lien vers l'enregistrement portant ce titre (sans distinction de casse ; les liens sans cible sont atténués), et le détail affiche la liste « Mentionné dans » (rétroliens).
 - Impression : le bouton « Imprimer » dans le détail d'un enregistrement ; style d'impression noir et blanc (sans menus ni fond).
 - Fond étoilé pouvant être activé/désactivé (dans le thème sombre) ; le thème clair suit la préférence du système.

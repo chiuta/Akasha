@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versión:** 2.2.3 · **Última actualización:** 2026-11-22
+**Versión:** 2.3.0 · **Última actualización:** 2026-11-29
 
 **Estado:** estable · **Sin conexión:** completo
 
@@ -28,6 +28,7 @@ Akasha es un registro personal de anotaciones (pensamientos, eventos, conocimien
 - «Ver el propio código»: muestra el código fuente completo que la aplicación escribe al reencarnarse (copiar o descargar).
 - «Comprobar la integridad»: verifica la propiedad de punto fijo (reexportación idéntica byte a byte), la presencia única del bloque de datos y la recarga de todos los registros.
 - «Exportar JSON», «Exportar Markdown» (un único archivo `akasha-records.md`, con los títulos en orden alfabético) e «Importar (JSON / .html)».
+- **Importación de Markdown, plantillas, nota del día (2.3.0):** «Importar Markdown» lee un archivo `akasha-records.md` (escrito por «Exportar Markdown»: se restauran título, categoría, resonancia, etiquetas, fecha y contenido; se omiten los registros idénticos ya presentes) o cualquier otro archivo `.md`/`.txt` como un único registro (el primer `# Título` pasa a ser el título). Límites: los encabezados Markdown del contenido se desplazan 3 niveles al exportar y se recuperan al importar, de modo que los de nivel 4 o más profundos vuelven como nivel 3. Los registros nuevos pueden partir de una **plantilla** (Diario, Nota de lectura, Proyecto) y la opción de menú **Nota del día** abre (o crea, con la fecha de hoy como título y la etiqueta `notita-zilei`) la nota diaria.
 - Enlaces entre registros: `[[Título]]` en el contenido se convierte en un enlace al registro con ese título (sin distinguir mayúsculas de minúsculas; los enlaces sin destino aparecen atenuados), y en el detalle aparece la lista «Mencionado en» (retroenlaces).
 - Impresión: el botón «Imprimir» en el detalle de un registro; estilo de impresión en blanco y negro (sin menús ni fondo).
 - Fondo estrellado que se puede activar/desactivar (en el tema oscuro); el tema claro sigue la preferencia del sistema.

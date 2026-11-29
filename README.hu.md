@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.2.3 · **Utolsó frissítés:** 2026-11-22
+**Verzió:** 2.3.0 · **Utolsó frissítés:** 2026-11-29
 
 **Állapot:** stabil · **Offline:** teljes
 
@@ -28,6 +28,7 @@ Az Akasha személyes bejegyzésnyilvántartás (gondolatok, események, ismerete
 - „Saját kód megtekintése”: megjeleníti a teljes forráskódot, amelyet az alkalmazás az újratestesüléskor ír (másolás vagy letöltés).
 - „Integritás ellenőrzése”: ellenőrzi a fixpont-tulajdonságot (bájtra azonos újraexportálás), az adatblokk egyedi jelenlétét és az összes bejegyzés újratöltését.
 - „JSON exportálása”, „Markdown exportálása” (egyetlen `akasha-records.md` fájl, a címsorok betűrendben) és „Importálás (JSON / .html)”.
+- **Markdown-import, sablonok, a nap jegyzete (2.3.0):** a „Markdown importálása” beolvas egy `akasha-records.md` fájlt (amelyet a „Markdown exportálása” írt: a cím, kategória, rezonancia, címkék, dátum és szöveg helyreáll; a már meglévő azonos bejegyzések kimaradnak), vagy bármely más `.md`/`.txt` fájlt egyetlen bejegyzésként (az első `# Cím` lesz a cím). Korlátok: a szövegben lévő Markdown-címsorok exportáláskor 3 szinttel lejjebb kerülnek, importáláskor visszaállnak, így a 4. vagy mélyebb szintű címsorok 3. szintként térnek vissza. Új bejegyzés indulhat **sablonból** (Napló, Olvasójegyzet, Projekt), a **A nap jegyzete** menüpont pedig megnyitja (vagy létrehozza a mai dátummal címként és a `notita-zilei` címkével) a napi jegyzetet.
 - Bejegyzések közötti hivatkozások: a tartalomban a `[[Cím]]` hivatkozássá válik az adott című bejegyzésre (kis- és nagybetűre érzéketlenül; a cél nélküli hivatkozások halványak), a részletnézetben pedig megjelenik az „Említve itt” lista (visszahivatkozások).
 - Nyomtatás: a „Nyomtatás” gomb egy bejegyzés részletnézetében; fekete-fehér nyomtatási stílus (menük és háttér nélkül).
 - Csillagos háttér, amely be- és kikapcsolható (a sötét témában); a világos téma a rendszerbeállítást követi.

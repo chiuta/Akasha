@@ -2,7 +2,7 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Version:** 2.2.3 · **Last updated:** 2026-11-22
+**Version:** 2.3.0 · **Last updated:** 2026-11-29
 
 **Status:** stable · **Offline:** complete
 
@@ -28,6 +28,7 @@ Akasha is a personal register of records (thoughts, events, knowledge, memories,
 - "View own code": shows the complete source that the application writes on reincarnation (copy or download).
 - "Check integrity": verifies the fix-point property (re-export with byte-identical output), the unique presence of the data block and the reloading of all records.
 - "Export JSON", "Export Markdown" (a single `akasha-records.md` file, with headings in alphabetical order) and "Import (JSON / .html)".
+- **Markdown import, templates, note of the day (2.3.0):** "Import Markdown" reads an `akasha-records.md` file (as written by "Export Markdown": title, category, resonance, tags, date and body are restored; identical records already present are skipped) or any other `.md`/`.txt` file as a single record (the first `# Heading` becomes the title). Limits: Markdown headings in a record's body are shifted by 3 levels on export and back on import, so headings of level 4 or deeper come back as level 3; the category is recognised by its name in any interface language. New records can start from a **template** (Journal, Reading note, Project: category, tag and section skeleton), and the menu item **Note of the day** opens (or creates, titled with today's date and tagged `notita-zilei`) a daily note.
 - Links between records: `[[Title]]` in the content becomes a link to the record with that title (case-insensitive; links without a target are dimmed), and the detail view shows a "Mentioned in" list (backlinks).
 - Printing: the "Print" button in a record's detail view; black-and-white print style (no menus or background).
 - Starry background that can be switched on/off (in the dark theme); the light theme follows the system preference.

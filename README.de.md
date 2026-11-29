@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.2.3 · **Zuletzt aktualisiert:** 2026-11-22
+**Version:** 2.3.0 · **Zuletzt aktualisiert:** 2026-11-29
 
 **Status:** stabil · **Offline:** vollständig
 
@@ -28,6 +28,7 @@ Akasha ist ein persönliches Register von Einträgen (Gedanken, Ereignisse, Wiss
 - „Eigenen Code ansehen“: zeigt den vollständigen Quelltext, den die Anwendung bei der Reinkarnation schreibt (kopieren oder herunterladen).
 - „Integrität prüfen“: prüft die Fixpunkt-Eigenschaft (byte-identischer Re-Export), das einmalige Vorhandensein des Datenblocks und das erneute Laden aller Einträge.
 - „JSON exportieren“, „Markdown exportieren“ (eine einzige Datei `akasha-records.md`, mit alphabetisch geordneten Überschriften) und „Importieren (JSON / .html)“.
+- **Markdown-Import, Vorlagen, Notiz des Tages (2.3.0):** „Markdown importieren“ liest eine Datei `akasha-records.md` (von „Markdown exportieren“ geschrieben: Titel, Kategorie, Resonanz, Schlagwörter, Datum und Text werden wiederhergestellt; bereits vorhandene identische Einträge werden übersprungen) oder jede andere `.md`-/`.txt`-Datei als einen einzelnen Eintrag (die erste `# Überschrift` wird zum Titel). Grenzen: Markdown-Überschriften im Text werden beim Export um 3 Ebenen verschoben und beim Import zurückgesetzt, Überschriften ab Ebene 4 kommen daher als Ebene 3 zurück. Neue Einträge können mit einer **Vorlage** beginnen (Tagebuch, Lesenotiz, Projekt), und der Menüpunkt **Notiz des Tages** öffnet (oder erstellt, mit dem heutigen Datum als Titel und dem Schlagwort `notita-zilei`) die Tagesnotiz.
 - Verknüpfungen zwischen Einträgen: `[[Titel]]` im Inhalt wird zu einem Link auf den Eintrag mit diesem Titel (Groß-/Kleinschreibung egal; Links ohne Ziel sind abgeblendet), und in der Detailansicht erscheint die Liste „Erwähnt in“ (Rückverweise).
 - Drucken: die Schaltfläche „Drucken“ in der Detailansicht eines Eintrags; Schwarz-Weiß-Druckstil (ohne Menüs und Hintergrund).
 - Sternenhintergrund, der ein-/ausgeschaltet werden kann (im dunklen Thema); das helle Thema folgt der Systemeinstellung.

@@ -2,6 +2,15 @@
 
 Format: SemVer MAJOR.MINOR.PATCH. Date: AAAA-LL-ZZ.
 
+## 2.3.0 — 2026-11-29
+
+- **Import Markdown** (meniu: „Importă Markdown”): citește fișierul scris de „Exportă Markdown” (titlu, categorie recunoscută după nume în orice limbă, rezonanță, etichete, dată, corp) sau orice `.md`/`.txt` ca o singură înregistrare; sare înregistrările identice (titlu + corp) deja existente; conținutul trece prin același `sanitizeRecord` ca importul JSON.
+- **Export Markdown corectat:** titlurile din corp se coborau toate la nivelul 4 (se pierdea nivelul); acum se coboară cu 3 niveluri (maximum 6), ca importul să le poată reface.
+- **Șabloane** pentru înregistrări noi: Jurnal, Lectură, Proiect (categorie, etichetă și schelet de secțiuni; nu suprascriu textul deja scris).
+- **Notița zilei** (meniu): deschide nota de azi (titlu = data locală, etichetă `notita-zilei`) sau creează una nouă dintr-un schelet.
+- Texte noi în ro, en, fr, it, es, pt, de, hu (cele neromâne, asistate de AI, nevalidate de vorbitori nativi); celelalte limbi folosesc engleza.
+- Teste noi: `tests/markdown-sablon.test.mjs`.
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

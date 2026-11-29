@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.2.3 · **Ultima actualizare:** 2026-11-22
+**Versiune:** 2.3.0 · **Ultima actualizare:** 2026-11-29
 
 **Stare:** stabil · **Offline:** complet
 
@@ -28,6 +28,7 @@ Akasha este un registru personal de înregistrări (gânduri, evenimente, cunoa�
 - „Vezi propriul cod": afișează sursa completă pe care aplicația o scrie la reîncarnare (copiere sau descărcare).
 - „Verifică integritatea": verifică proprietatea de fix-point (reexport cu octeți identici), prezența unică a blocului de date și reîncărcarea tuturor înregistrărilor.
 - „Exportă JSON", „Exportă Markdown" (un singur fișier `akasha-records.md`, cu titluri în ordine alfabetică) și „Importă (JSON / .html)".
+- **Import Markdown, șabloane, notița zilei (2.3.0):** „Importă Markdown” citește un fișier `akasha-records.md` (scris de „Exportă Markdown”: titlul, categoria, rezonanța, etichetele, data și corpul se refac; înregistrările identice deja existente se sar) sau orice alt fișier `.md`/`.txt` ca o singură înregistrare (primul `# Titlu` devine titlul). Limite: titlurile Markdown din corp se coboară cu 3 niveluri la export și se urcă la import, deci titlurile de nivel 4 sau mai adânci revin ca nivel 3; categoria se recunoaște după nume în orice limbă a interfeței. Înregistrările noi pot porni dintr-un **șablon** (Jurnal, Lectură, Proiect: categorie, etichetă și schelet de secțiuni), iar elementul de meniu **Notița zilei** deschide (sau creează, cu data de azi ca titlu și eticheta `notita-zilei`) nota zilnică.
 - Legături între înregistrări: `[[Titlu]]` în conținut devine legătură către înregistrarea cu acel titlu (cu majuscule/minuscule indiferente; legăturile fără țintă sunt estompate), iar în detaliu apare lista „Menționat în" (retrolegături).
 - Tipărire: butonul „Tipărește" din detaliul unei înregistrări; stil de tipărire alb-negru (fără meniuri și fundal).
 - Fundal cu stele, care poate fi pornit/oprit (în tema întunecată); tema luminoasă urmează preferința sistemului.

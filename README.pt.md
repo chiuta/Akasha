@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 2.2.3 · **Última atualização:** 2026-11-22
+**Versão:** 2.3.0 · **Última atualização:** 2026-11-29
 
 **Estado:** estável · **Offline:** completo
 
@@ -28,6 +28,7 @@ O Akasha é um registo pessoal de entradas (pensamentos, eventos, conhecimento, 
 - «Ver o próprio código»: mostra o código-fonte completo que a aplicação escreve na reencarnação (copiar ou transferir).
 - «Verificar a integridade»: verifica a propriedade de ponto fixo (reexportação idêntica byte a byte), a presença única do bloco de dados e o recarregamento de todas as entradas.
 - «Exportar JSON», «Exportar Markdown» (um único ficheiro `akasha-records.md`, com os títulos por ordem alfabética) e «Importar (JSON / .html)».
+- **Importação de Markdown, modelos, nota do dia (2.3.0):** «Importar Markdown» lê um ficheiro `akasha-records.md` (escrito por «Exportar Markdown»: título, categoria, ressonância, etiquetas, data e conteúdo são restaurados; os registos idênticos já presentes são ignorados) ou qualquer outro ficheiro `.md`/`.txt` como um único registo (o primeiro `# Título` passa a ser o título). Limites: os títulos Markdown do conteúdo são deslocados 3 níveis na exportação e repostos na importação, pelo que os de nível 4 ou mais profundos voltam como nível 3. Os novos registos podem partir de um **modelo** (Diário, Nota de leitura, Projeto) e a opção de menu **Nota do dia** abre (ou cria, com a data de hoje como título e a etiqueta `notita-zilei`) a nota diária.
 - Ligações entre entradas: `[[Título]]` no conteúdo torna-se uma ligação para a entrada com esse título (sem distinção entre maiúsculas e minúsculas; as ligações sem destino aparecem atenuadas), e no detalhe surge a lista «Mencionado em» (ligações inversas).
 - Impressão: o botão «Imprimir» no detalhe de uma entrada; estilo de impressão a preto e branco (sem menus nem fundo).
 - Fundo estrelado que pode ser ligado/desligado (no tema escuro); o tema claro segue a preferência do sistema.

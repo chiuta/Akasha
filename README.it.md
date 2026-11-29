@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · **Italiano** · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versione:** 2.2.3 · **Ultimo aggiornamento:** 2026-11-22
+**Versione:** 2.3.0 · **Ultimo aggiornamento:** 2026-11-29
 
 **Stato:** stabile · **Offline:** completo
 
@@ -28,6 +28,7 @@ Akasha è un registro personale di annotazioni (pensieri, eventi, conoscenze, ri
 - «Vedi il proprio codice»: mostra il sorgente completo che l'applicazione scrive durante la reincarnazione (copia o download).
 - «Verifica l'integrità»: verifica la proprietà di punto fisso (riesportazione identica byte per byte), la presenza unica del blocco di dati e il ricaricamento di tutte le registrazioni.
 - «Esporta JSON», «Esporta Markdown» (un unico file `akasha-records.md`, con i titoli in ordine alfabetico) e «Importa (JSON / .html)».
+- **Importazione Markdown, modelli, nota del giorno (2.3.0):** «Importa Markdown» legge un file `akasha-records.md` (scritto da «Esporta Markdown»: titolo, categoria, risonanza, etichette, data e testo vengono ripristinati; le registrazioni identiche già presenti sono saltate) oppure qualsiasi altro file `.md`/`.txt` come singola registrazione (il primo `# Titolo` diventa il titolo). Limiti: i titoli Markdown nel testo sono spostati di 3 livelli in esportazione e ripristinati in importazione, quindi i titoli di livello 4 o più profondi tornano al livello 3. Le nuove registrazioni possono partire da un **modello** (Diario, Nota di lettura, Progetto) e la voce di menu **Nota del giorno** apre (o crea, con la data di oggi come titolo e l'etichetta `notita-zilei`) la nota quotidiana.
 - Collegamenti tra registrazioni: `[[Titolo]]` nel contenuto diventa un collegamento alla registrazione con quel titolo (senza distinzione tra maiuscole e minuscole; i collegamenti senza destinazione sono attenuati), e nel dettaglio compare l'elenco «Citato in» (collegamenti inversi).
 - Stampa: il pulsante «Stampa» nel dettaglio di una registrazione; stile di stampa in bianco e nero (senza menu né sfondo).
 - Sfondo stellato attivabile/disattivabile (nel tema scuro); il tema chiaro segue la preferenza del sistema.
