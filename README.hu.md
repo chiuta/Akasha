@@ -68,7 +68,7 @@ Töltse le az `index.html` fájlt, és nyissa meg közvetlenül a fájlrendszerb
 
 ## Licenc
 
-MIT licenc az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licenceiket.
+Apache-2.0 licenc az alkalmazás kódjára és szerkezetére — lásd a `LICENSE` fájlt. A fájlban esetlegesen szereplő harmadik féltől származó könyvtárak megtartják saját licenceiket.
 
 ## Audit
 

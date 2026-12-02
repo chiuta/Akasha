@@ -68,7 +68,7 @@ Laden Sie `index.html` herunter und öffnen Sie sie direkt aus dem Dateisystem (
 
 ## Lizenz
 
-MIT-Lizenz für den Code und die Struktur der Anwendung — siehe Datei `LICENSE`. Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0-Lizenz für den Code und die Struktur der Anwendung — siehe Datei `LICENSE`. Eventuelle in der Datei enthaltene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
 
 ## Audit
 

@@ -68,7 +68,7 @@ Descarga `index.html` y ábrelo directamente desde el sistema de archivos (`file
 
 ## Licencia
 
-Licencia MIT para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Licencia Apache-2.0 para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las eventuales bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 ## Auditoría
 

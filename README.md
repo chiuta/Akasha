@@ -68,7 +68,7 @@ Download `index.html` and open it directly from the file system (`file://`), wit
 
 ## License
 
-MIT license for the code and structure of the application — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
+Apache License 2.0 for the code and structure of the application — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
 
 ## Audit
 

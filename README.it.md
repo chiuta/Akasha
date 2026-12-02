@@ -69,7 +69,7 @@ Scarica `index.html` e aprilo direttamente dal file system (`file://`), senza se
 
 ## Licenza
 
-Licenza MIT per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
+Licenza Apache-2.0 per il codice e la struttura dell'applicazione — vedi il file `LICENSE`. Le eventuali librerie di terze parti incluse nel file mantengono le proprie licenze.
 
 ## Audit
 

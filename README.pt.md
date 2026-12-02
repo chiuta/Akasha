@@ -68,7 +68,7 @@ Transfira `index.html` e abra-o diretamente a partir do sistema de ficheiros (`f
 
 ## Licença
 
-Licença MIT para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Licença Apache-2.0 para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Auditoria
 

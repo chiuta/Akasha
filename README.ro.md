@@ -73,7 +73,7 @@ Descărcați `index.html` și deschideți-l direct din sistemul de fișiere (`fi
 
 ## Licență
 
-Licență MIT pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Licență Apache-2.0 pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 ## Audit
 
