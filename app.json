@@ -16,8 +16,8 @@
     "akasha:autosave:v1",
     "akasha:lastreinc:v1"
   ],
-  "sizeBytes": 1135893,
-  "sha256": "6d200a50f1c157feb54f78bdbf7a2c577dfea65ef409d502f974fc3285f6cdd3",
+  "sizeBytes": 1137494,
+  "sha256": "bf11ec76d591b665cab52a1cf3d060410451c15afbbb07eba1cac93592431731",
   "csp": {
     "present": true,
     "directives": {
