@@ -16,13 +16,13 @@
     "akasha:autosave:v1",
     "akasha:lastreinc:v1"
   ],
-  "sizeBytes": 1138829,
-  "sha256": "bef990e97bc0f1064e3c6b4a4c44f22f7cbc6e39833d9d75d4f878ca5ec87e3e",
+  "sizeBytes": 1141267,
+  "sha256": "9dc698c0eec2414a7e0f087dde78567bdcbd6e0c64e77647ffe80716601c51cb",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×7",
+      "script-src": "sha256×8",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "font-src": "data:",
