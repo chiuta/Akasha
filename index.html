@@ -7721,7 +7721,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="color-scheme" content="dark light">
 <meta name="application-version" content="2.3.1">
 <meta name="last-updated" content="2026-12-27">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-F6fE39P8C8dDk6A+6VcoPDveAch9OcgrQSxom/cZLcY=' 'sha256-9HY5JdSCEJwlJt3b3bOXPR4NQZn9YOsJydoOyoeaS6U=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-2JuLkD1L40ZmxKMwc2aWPGq4ER1WsgvThb8JDCIcqfw=' 'sha256-LalmVbAyqIbuVtDGjpyuQU2PlglJoe1vfNDAV6uD/Tc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-F6fE39P8C8dDk6A+6VcoPDveAch9OcgrQSxom/cZLcY=' 'sha256-9HY5JdSCEJwlJt3b3bOXPR4NQZn9YOsJydoOyoeaS6U=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-9ccEUoaENVgmTCaa7RBYqGrQhCyGpO6Lem5YLQGp1nA=' 'sha256-LalmVbAyqIbuVtDGjpyuQU2PlglJoe1vfNDAV6uD/Tc=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <title>Akasha · Registru akashic</title>
 <meta name="description" content="Akasha — registru akashic offline, un singur fișier HTML quine. Zero dependențe, zero telemetrie.">
 <!-- ============================================================
@@ -8422,7 +8422,8 @@ DICT.en = {
   ver_round:"Data round-trip", ver_round_ok:"all records reload", ver_round_bad:"data loss", ver_size:"Size",
   st_title:"Statistics", st_total:"Records", st_words:"Words", st_tags:"Unique tags", st_span:"Days spanned", st_bycat:"By category",
   ab_title:"About Akasha",
-  t_saved:"Inscription saved", t_deleted:"Record deleted", t_dup:"Record duplicated", t_reincarnated:"Akasha reincarnated → akasha.html",
+  t_saved:"Inscription saved", t_deleted:"Record deleted", t_dup:"Record duplicated", t_reincarnated:"Download of akasha.html requested. Check the file and open it next time.",
+  restore_drop_q:"Delete the unrestored copy of your changes from this browser?", imp_undo:"Undo import",
   t_exported:"JSON exported", t_imported:"Imported: ", t_import_err:"Invalid file", t_nothing:"Nothing to save — add a title",
   unsaved:"You have unsaved changes. Reincarnate (Ctrl/⌘+S) to keep them.",
   last_reinc:"Last reincarnation:",
@@ -8463,7 +8464,8 @@ DICT.ro = {
   ver_round:"Round-trip date", ver_round_ok:"toate înregistrările se reîncarcă", ver_round_bad:"pierdere de date", ver_size:"Dimensiune",
   st_title:"Statistici", st_total:"Înregistrări", st_words:"Cuvinte", st_tags:"Etichete unice", st_span:"Zile acoperite", st_bycat:"După categorie",
   ab_title:"Despre Akasha",
-  t_saved:"Inscripție salvată", t_deleted:"Înregistrare ștearsă", t_dup:"Înregistrare duplicată", t_reincarnated:"Akasha s-a reîncarnat → akasha.html",
+  t_saved:"Inscripție salvată", t_deleted:"Înregistrare ștearsă", t_dup:"Înregistrare duplicată", t_reincarnated:"Am cerut descărcarea lui akasha.html. Verifică fișierul și deschide-l data viitoare.",
+  restore_drop_q:"Ștergi din acest browser copia nerestaurată a modificărilor?", imp_undo:"Anulează importul",
   t_exported:"JSON exportat", t_imported:"Importat: ", t_import_err:"Fișier invalid", t_nothing:"Nimic de salvat — adaugă un titlu",
   unsaved:"Ai modificări nesalvate. Reîncarnează (Ctrl/⌘+S) ca să le păstrezi.",
   last_reinc:"Ultima reîncarnare:",
@@ -11071,7 +11073,7 @@ function downloadFile(text, name, mime){
 }
 function reincarnate(){
   var ok=downloadFile(buildSource(),"akasha.html","text/html");
-  if(ok){ dirty=false; lastReinc=new Date().toISOString(); try{ localStorage.setItem(LASTREINC_KEY,lastReinc); }catch(e){} updateUnsaved(); try{ localStorage.removeItem(AUTOSAVE_KEY); }catch(e){} toast(t("t_reincarnated"),"gold"); }
+  if(ok){ dirty=false; lastReinc=new Date().toISOString(); try{ localStorage.setItem(LASTREINC_KEY,lastReinc); }catch(e){} updateUnsaved(); toast(t("t_reincarnated"),"gold"); }
 }
 
 /* count data-block occurrences */
@@ -11755,16 +11757,23 @@ function importFile(){
         if(!data || !Array.isArray(data.records)) throw new Error("bad");
         // merge by id (incoming wins), each record sanitized → no crashes, no seed hijack
         var byId=Object.create(null); state.records.forEach(function(r){byId[r.id]=r;});
-        var added=0, updated=0;
+        var added=0, updated=0, older=0, same=0, before=state.records.slice();
         data.records.forEach(function(raw){
           var r=sanitizeRecord(raw); if(!r) return;
-          if(byId[r.id]) updated++; else added++;
+          var o=byId[r.id];
+          if(o){
+            var keys=["title","cat","res","tags","body"];
+            if(keys.every(function(k){return JSON.stringify(o[k])===JSON.stringify(r[k]);})){ same++; return; }
+            if(!raw.updated || Date.parse(r.updated)<Date.parse(o.updated)){ older++; return; }
+            updated++;
+          } else added++;
           byId[r.id]=r;
         });
         state.records=Object.keys(byId).map(function(k){return byId[k];});
         // meta.* din fișier NU se aplică: importul îmbină înregistrări, iar preferințele (ex. fundalul cu stele) rămân ale utilizatorului
         markDirty(); render();
-        toast(t("t_imported")+(added+updated)+" (+"+added+(updated?(" \u21BB"+updated):"")+")","gold");
+        toast(t("t_imported")+(added+updated)+" (+"+added+(updated?(" \u21BB"+updated):"")+(older?(" \u2298"+older):"")+(same?(" ="+same):"")+")","gold",
+          (added||updated)?{label:t("imp_undo"),fn:function(){ state.records=before; markDirty(); render(); }}:null);
       }catch(e){ toast(t("t_import_err"),"warn"); }
     };
     rd.readAsText(f);
@@ -11917,27 +11926,51 @@ window.addEventListener("beforeunload",function(e){
 });
 
 /* ── restore banner (autosave newer than embedded) ── */
-function maybeOfferRestore(){
-  var as=readAutosave();
-  if(!as || !as.state || !Array.isArray(as.state.records)) return;
-  // offer only if it actually differs from embedded
-  var a=JSON.stringify(as.state.records), b=JSON.stringify(state.records);
-  if(a===b) return;
-  var banner=$("#banner"); banner.classList.add("show");
-  $("#restoreYes").onclick=function(){
-    // localStorage is not a trusted source (shared origin, manual edits, older versions): coerce every record like an import
-    var seen=Object.create(null), recs=[];
-    as.state.records.forEach(function(raw){
+/* Copia diferită de fișier se mută imediat în PENDING_KEY, ca prima modificare (markDirty → autosave) să n-o suprascrie. */
+var PENDING_KEY = "akasha:autosave:pending";
+function readPending(){
+  try{ var v=JSON.parse(localStorage.getItem(PENDING_KEY)); return Array.isArray(v)?v.filter(function(c){return c&&c.state&&Array.isArray(c.state.records);}):[]; }catch(e){ return []; }
+}
+// localStorage is not a trusted source (shared origin, manual edits, older versions): coerce every record like an import
+function applyCopies(copies){
+  var byId=Object.create(null), order=[];
+  function put(r){ var o=byId[r.id]; if(!o){ order.push(r.id); byId[r.id]=r; } else if(!(Date.parse(r.updated)<Date.parse(o.updated))) byId[r.id]=r; }
+  // doar exemplele neatinse pe ecran: copia le înlocuiește (nu reînvie exemplele șterse); altfel îmbinare după id
+  if(dirty || !state.records.every(function(r){return r.seed===true;})) state.records.forEach(put);
+  copies.forEach(function(c){
+    c.state.records.forEach(function(raw){
       var r=sanitizeRecord(raw); if(!r) return;
       if(raw.seed===true && /^seed-[123]$/.test(r.id)) r.seed=true;
-      if(seen[r.id]!==undefined) recs[seen[r.id]]=r; else { seen[r.id]=recs.length; recs.push(r); }
+      put(r);
     });
-    var am=(as.state.meta && typeof as.state.meta==="object") ? as.state.meta : {};
-    state={version:1, meta:{created:(typeof am.created==="string"?am.created.slice(0,10):new Date().toISOString().slice(0,10)), stars:(typeof am.stars==="boolean"?am.stars:true)}, records:recs};
-    if(typeof am.lang==="string" && Object.prototype.hasOwnProperty.call(DICT,am.lang)){ state.meta.lang=am.lang; ui.lang=am.lang; }
-    banner.classList.remove("show"); dirty=true; updateUnsaved();
-    localizeSeeds(); applyI18nStatic(); applyStars(); render(); toast(t("t_restored"),"gold"); };
-  $("#restoreNo").onclick=function(){ banner.classList.remove("show"); try{ localStorage.removeItem(AUTOSAVE_KEY); }catch(e){} };
+  });
+  var am=copies[copies.length-1].state.meta; am=(am && typeof am==="object") ? am : {};
+  state={version:1, meta:{created:(typeof am.created==="string"?am.created.slice(0,10):new Date().toISOString().slice(0,10)), stars:(typeof am.stars==="boolean"?am.stars:true)}, records:order.map(function(id){return byId[id];})};
+  if(typeof am.lang==="string" && Object.prototype.hasOwnProperty.call(DICT,am.lang)){ state.meta.lang=am.lang; ui.lang=am.lang; }
+  dirty=true; invalidateSearchIndex(); updateUnsaved();
+  localizeSeeds(); applyI18nStatic(); applyStars(); render(); toast(t("t_restored"),"gold");
+}
+function maybeOfferRestore(){
+  var as=readAutosave(), pend=readPending();
+  if(as && as.state && Array.isArray(as.state.records)){
+    var a=JSON.stringify(as.state.records), b=JSON.stringify(state.records);
+    if(a!==b){
+      // pe https fișierul servit are doar exemplele: copia din browser este starea utilizatorului
+      if(!pend.length && location.protocol==="https:" && state.records.every(function(r){return r.seed===true;})){ applyCopies([as]); return; }
+      if(!pend.some(function(c){return JSON.stringify(c.state.records)===a;})){
+        pend=pend.concat([as]).slice(-5);
+        try{ localStorage.setItem(PENDING_KEY, JSON.stringify(pend)); }catch(e){}
+      }
+    }
+  }
+  if(!pend.length) return;
+  var banner=$("#banner"); banner.classList.add("show");
+  function drop(){ try{ localStorage.removeItem(PENDING_KEY); }catch(e){} }
+  $("#restoreYes").onclick=function(){ banner.classList.remove("show"); applyCopies(pend); autosave(); drop(); };
+  $("#restoreNo").onclick=function(){
+    banner.classList.remove("show");
+    if(window.FFF && FFF.dialog) FFF.dialog.confirm(t("restore_drop_q")).then(function(ok){ if(ok) drop(); });
+  };
 }
 
 /* ── R8 (1.1.0): citire cu voce tare, cod QR pentru înregistrări, accesibilitate ── */
