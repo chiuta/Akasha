@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "akasha",
   "name": "Akasha · Registru akashic",
-  "version": "2.3.0",
-  "updated": "2026-12-26",
+  "version": "2.3.1",
+  "updated": "2026-12-27",
   "description": "Akasha — registru akashic offline, un singur fișier HTML quine. Zero dependențe, zero telemetrie.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "akasha:autosave:v1",
     "akasha:lastreinc:v1"
   ],
-  "sizeBytes": 1146940,
-  "sha256": "1e5a7bdfcd8e8b3c37f163f509fe9ee2db453dd78e57c9462d69f0a5f564d226",
+  "sizeBytes": 1147699,
+  "sha256": "0125a49546b6c67cad83d2b232e14b87bb4395bfec7d2030de99ab77ed94ff5d",
   "csp": {
     "present": true,
     "directives": {
@@ -76,7 +76,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
